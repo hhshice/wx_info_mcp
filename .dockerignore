@@ -1,0 +1,12 @@
+.git
+.venv
+.trial-env
+.trial-source
+.trial-tests
+__pycache__
+*.py[cod]
+*.egg-info
+build
+dist
+build
+dist
